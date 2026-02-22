@@ -1,0 +1,90 @@
+.leaderboard-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+}
+
+.leaderboard-card {
+    padding: var(--space-lg);
+}
+
+.leaderboard-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.leaderboard-row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md) var(--space-lg);
+    border-radius: var(--radius-md);
+    background: var(--bg-tertiary);
+    transition: all var(--transition-base);
+}
+
+.leaderboard-row.is-you {
+    background: var(--primary-glow);
+    border: 1px solid var(--primary);
+}
+
+.leaderboard-row:hover {
+    transform: translateX(4px);
+}
+
+.leaderboard-rank {
+    width: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.medal {
+    font-size: 1.5rem;
+}
+
+.rank-number {
+    font-size: var(--font-lg);
+    font-weight: 700;
+    color: var(--text-tertiary);
+}
+
+.leaderboard-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.leaderboard-info {
+    flex: 1;
+}
+
+.leaderboard-name {
+    font-size: var(--font-md);
+    font-weight: 600;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.leaderboard-streak {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    flex-shrink: 0;
+}
+
+.fire-icon {
+    color: var(--accent);
+}
+
+.streak-value {
+    font-size: var(--font-xl);
+    font-weight: 800;
+    color: var(--text-primary);
+}

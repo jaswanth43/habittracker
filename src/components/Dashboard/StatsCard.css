@@ -1,0 +1,106 @@
+.stats-card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-lg);
+    background: var(--bg-card);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-base);
+    position: relative;
+    overflow: hidden;
+}
+
+.stats-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.stats-card-primary::before {
+    background: linear-gradient(90deg, var(--primary), var(--primary-light));
+}
+
+.stats-card-success::before {
+    background: linear-gradient(90deg, var(--success), var(--success-light));
+}
+
+.stats-card-danger::before {
+    background: linear-gradient(90deg, var(--danger), var(--danger-light));
+}
+
+.stats-card-gold::before {
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+}
+
+.stats-card-freeze::before {
+    background: linear-gradient(90deg, var(--freeze), var(--freeze-light));
+}
+
+.stats-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+
+.stats-card-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.stats-card-primary .stats-card-icon {
+    background: var(--primary-glow);
+    color: var(--primary);
+}
+
+.stats-card-success .stats-card-icon {
+    background: var(--success-glow);
+    color: var(--success);
+}
+
+.stats-card-danger .stats-card-icon {
+    background: var(--danger-glow);
+    color: var(--danger);
+}
+
+.stats-card-gold .stats-card-icon {
+    background: var(--gold-glow);
+    color: var(--gold);
+}
+
+.stats-card-freeze .stats-card-icon {
+    background: var(--freeze-glow);
+    color: var(--freeze);
+}
+
+.stats-card-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.stats-card-label {
+    font-size: var(--font-xs);
+    color: var(--text-tertiary);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stats-card-value {
+    font-size: var(--font-2xl);
+    font-weight: 800;
+    color: var(--text-primary);
+    line-height: 1.2;
+    margin-top: 2px;
+}

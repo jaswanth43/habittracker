@@ -1,0 +1,163 @@
+.calendar-grid-wrapper {
+    width: 100%;
+}
+
+.calendar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--space-lg);
+}
+
+.calendar-header h3 {
+    font-size: var(--font-lg);
+    font-weight: 700;
+}
+
+.calendar-weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+    margin-bottom: var(--space-sm);
+}
+
+.weekday {
+    text-align: center;
+    font-size: var(--font-xs);
+    font-weight: 600;
+    color: var(--text-tertiary);
+    padding: var(--space-sm) 0;
+}
+
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+}
+
+.day-cell {
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    position: relative;
+    transition: all var(--transition-fast);
+    background: var(--bg-tertiary);
+    gap: 2px;
+}
+
+.day-cell:hover {
+    background: var(--primary-glow);
+}
+
+.day-empty {
+    background: transparent;
+    cursor: default;
+}
+
+.day-empty:hover {
+    background: transparent;
+}
+
+.day-number {
+    font-size: var(--font-sm);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.day-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+
+/* Status colors */
+.day-completed {
+    background: var(--success-glow);
+}
+
+.day-completed .day-number {
+    color: var(--success);
+}
+
+.day-completed .day-dot {
+    background: var(--success);
+}
+
+.day-missed {
+    background: var(--danger-glow);
+}
+
+.day-missed .day-number {
+    color: var(--danger);
+}
+
+.day-missed .day-dot {
+    background: var(--danger);
+}
+
+.day-freeze {
+    background: var(--freeze-glow);
+}
+
+.day-freeze .day-number {
+    color: var(--freeze);
+}
+
+.day-freeze .day-dot {
+    background: var(--freeze);
+}
+
+.day-today {
+    border: 2px solid var(--primary);
+}
+
+/* Legend */
+.calendar-legend {
+    display: flex;
+    gap: var(--space-lg);
+    justify-content: center;
+    margin-top: var(--space-lg);
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--border-color);
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    font-size: var(--font-xs);
+    color: var(--text-tertiary);
+}
+
+.legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.legend-completed {
+    background: var(--success);
+}
+
+.legend-missed {
+    background: var(--danger);
+}
+
+.legend-freeze {
+    background: var(--freeze);
+}
+
+@media (max-width: 480px) {
+    .day-number {
+        font-size: var(--font-xs);
+    }
+
+    .day-dot {
+        width: 4px;
+        height: 4px;
+    }
+}

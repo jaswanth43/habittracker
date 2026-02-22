@@ -1,0 +1,76 @@
+.phone-reminder-banner {
+    position: fixed;
+    top: 84px;
+    right: var(--space-lg);
+    max-width: 420px;
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md) var(--space-lg);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xl);
+    z-index: 250;
+    backdrop-filter: blur(12px);
+}
+
+.reminder-icon-wrap {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-md);
+    background: linear-gradient(135deg, var(--primary-glow), rgba(108, 99, 255, 0.15));
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.reminder-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.reminder-title {
+    font-size: var(--font-sm);
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+}
+
+.reminder-desc {
+    font-size: var(--font-xs);
+    color: var(--text-tertiary);
+    line-height: 1.4;
+}
+
+.reminder-cta {
+    flex-shrink: 0;
+}
+
+.reminder-close {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-sm);
+    color: var(--text-tertiary);
+    transition: all var(--transition-fast);
+}
+
+.reminder-close:hover {
+    color: var(--text-primary);
+    background: var(--bg-tertiary);
+}
+
+@media (max-width: 768px) {
+    .phone-reminder-banner {
+        left: var(--space-md);
+        right: var(--space-md);
+        max-width: none;
+        top: 80px;
+    }
+}

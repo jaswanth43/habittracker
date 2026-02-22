@@ -1,0 +1,45 @@
+.notes-modal {
+    max-width: 500px;
+    width: 90vw;
+}
+
+.notes-date {
+    font-size: var(--font-sm);
+    color: var(--primary);
+    font-weight: 600;
+    margin-bottom: var(--space-xs);
+}
+
+.notes-helper {
+    font-size: var(--font-xs);
+    color: var(--text-tertiary);
+    margin-bottom: var(--space-md);
+    line-height: 1.5;
+}
+
+.notes-textarea {
+    min-height: 140px;
+    resize: vertical;
+    font-size: var(--font-sm);
+    line-height: 1.7;
+    white-space: pre-wrap;
+    margin-bottom: var(--space-md);
+}
+
+.notes-textarea::placeholder {
+    color: var(--text-tertiary);
+    opacity: 0.5;
+}
+
+/* Notes display in calendar/goal dashboard */
+.log-notes {
+    margin-top: var(--space-sm);
+    padding: var(--space-sm) var(--space-md);
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-md);
+    border-left: 3px solid var(--primary);
+    font-size: var(--font-xs);
+    color: var(--text-secondary);
+    white-space: pre-wrap;
+    line-height: 1.6;
+}

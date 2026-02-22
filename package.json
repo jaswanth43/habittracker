@@ -1,0 +1,24 @@
+{
+  "name": "daliyhabittracker",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.4",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1"
+  },
+  "dependencies": {
+    "canvas-confetti": "^1.9.4",
+    "date-fns": "^4.1.0",
+    "firebase": "^12.9.0",
+    "framer-motion": "^12.34.3",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^7.13.0"
+  }
+}
